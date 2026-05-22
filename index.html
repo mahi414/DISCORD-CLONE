@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://unpkg.com/feather-icons"></script>
+    <link href="/main.css" rel="stylesheet">
+
+    <title>Document</title>
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+
+        .nav-style:hover{
+             border-radius: 0.75rem; 
+             background-color: #5865f2;
+
+        }
+       .nav-style{
+        font-weight: bold;
+        font-size: medium;
+        padding: 12px;
+       }
+
+        @media (max-width: 994px) {
+            .nav-links{
+            display: none;
+            }
+        }
+
+         .crown {
+        animation: 3s linear 1s infinite alternate float;
+        }
+
+         @keyframes float {
+            from {
+            transform: translateY(0);
+            }
+
+            to {
+            transform: translateY(-20px);
+            }
+         }
+  
+   
+    </style>
+</head>
+<body class="m-0 p-0 font-display">
+    <div class="bg-darkBlue
+        bg-[url('https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/674584097f8482257f855b1c_BG-2025.png')]
+        bg-no-repeat
+        bg-cover
+        ">
+
+        <!--navigation bar-->
+        <nav class="" >
+            <div class="  relative flex justify-between items-center w-full h-30 px-3 md:px-5 lg:px-8">
+
+                <!--logo-->
+                <div class="min-w-48 h-10 border-none">
+                     <a href="#">
+                        <img src="./image/logo.png" class="w-full h-full object-cover">
+                    </a>
+
+                </div>
+               
+            
+
+                <div class="h-12 hidden lg:block lg:w-160 xl:w-4xl shrink">
+                     <ul class="flex items-center justify-between w-full h-full space-evenly nav-links">
+                        <li>
+                            <div class="nav-style" >
+                                <p class="text-white">Download</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="nav-style" >
+                                <p class="text-white">Nitro</p>
+                            </div>
+                        </li>
+                         <li>
+                            <div class="nav-style" >
+                                <p class="text-white">Discover</p>
+                            </div>
+                        </li>
+                         <li>
+                            <div class="nav-style flex justify-center items-center gap-1">
+                                <p class="text-white">Safety</p>
+
+                                <svg xmlns="http://www.w3.org/2000/svg"
+                                class="w-4 h-4 text-white/70"
+                                fill="none"
+                                viewBox="0 0 24 24"
+                                stroke="currentColor">
+
+                                <path stroke-linecap="round"
+                                stroke-linejoin="round"
+                                stroke-width="2"
+                                d="M19 9l-7 7-7-7" />
+                                </svg>
+
+                            </div>
+                        </li>
+                         <li>
+                            <div class="nav-style flex justify-center items-center gap-1" >
+                                <p class="text-white">Quests</p>
+
+                                <svg xmlns="http://www.w3.org/2000/svg"
+                                class="w-4 h-4 text-white/70"
+                                fill="none"
+                                viewBox="0 0 24 24"
+                                stroke="currentColor">
+
+                                <path stroke-linecap="round"
+                                stroke-linejoin="round"
+                                stroke-width="2"
+                                d="M19 9l-7 7-7-7" />
+                                </svg>
+                            </div>
+                        </li>
+                         <li>
+                            <div class="nav-style flex justify-center items-center gap-1">
+                                <p class="text-white">Suppport</p>
+
+                                <svg xmlns="http://www.w3.org/2000/svg"
+                                class="w-4 h-4 text-white/70"
+                                fill="none"
+                                viewBox="0 0 24 24"
+                                stroke="currentColor">
+
+                                <path stroke-linecap="round"
+                                stroke-linejoin="round"
+                                stroke-width="2"
+                                d="M19 9l-7 7-7-7" />
+                                </svg>
+                            </div>
+                        </li>
+                         <li>
+                            <div class="nav-style  flex justify-center items-center gap-1">
+                                <p class="text-white">Blog</p>
+                                <svg xmlns="http://www.w3.org/2000/svg"
+                                class="w-4 h-4 text-white/70"
+                                fill="none"
+                                viewBox="0 0 24 24"
+                                stroke="currentColor">
+
+                                <path stroke-linecap="round"
+                                stroke-linejoin="round"
+                                stroke-width="2"
+                                d="M19 9l-7 7-7-7" />
+                                </svg>
+                            </div>
+                        </li>
+                         <li>
+                            <div class="nav-style flex justify-center items-center gap-1">
+                                <p class="text-white">Developers</p>
+                                <svg xmlns="http://www.w3.org/2000/svg"
+                                class="w-4 h-4 text-white/70"
+                                fill="none"
+                                viewBox="0 0 24 24"
+                                stroke="currentColor">
+
+                                <path stroke-linecap="round"
+                                stroke-linejoin="round"
+                                  stroke-width="2"
+                                    d="M19 9l-7 7-7-7" />
+                                </svg>
+                            </div>
+                        </li>
+                         <li>
+                            <div class="nav-style">
+                                <p  class="text-white">Careers</p>
+                            </div>
+                        </li>
+                    </ul>
+               
+                </div>
+                
+
+                <!--button-->
+
+                <button class="px-4 py-2 h-10 font-bold text-black  bg-white rounded-2xl shrink-0 ">Open Discord</button>
+
+            </div>
+        </nav>
+
+        <!--hero section-->
+
+        <section class="relative py-8">
+
+             <div class="crown  absolute w-fit h-fit  left-170 -top-15">
+                    <img src="./image/crown.png" alt="" loading="lazy" class="h-50 w-50">
+                </div>
+
+            <div class=" flex flex-row w-9/12 mx-auto h-full gap-24 items-center justify-evenly">
+
+
+                <!--hero text-->
+                <div class="-translate-y-10">
+                    <h1 class="text-white text-7xl font-black leading-[0.85] tracking-[-0.06em]">GROUP CHAT <br>THAT'S ALL<br> FUN & GAMES</h1>
+                    <p class="text-white text-xl  mt-4">Discord is great for playing games and chilling with <br>
+                        friends, or even building a worldwide community. <br>
+                        Customize your own space to talk, play, and 
+                        <br>hang out.
+                    </p>
+
+                </div>
+
+
+                <!--hero image-->
+                <div class="relative w-140 ">
+                    <img src="./image/hero.png" loading="lazy" alt="" class="absolute top-72 right-132 h-62.5">
+                    <img src="./image/hero-computer.png" loading="lazy" alt=""  weight="" class="">
+                    <img src="./image/hero-boy.png"  loading="lazy" alt="" class="h-50.5 absolute top-72 left-110">
+                </div>
+
+            </div>
+
+            <!--button div-->
+                <div class="flex flex-row items-center justify-center gap-8 mt-16">
+                    <button class="flex items-center-safe
+                    gap-2 p-4 text-black  rounded-xl bg-white text-xl bold font-display">
+
+                          <svg xmlns="http://www.w3.org/2000/svg" 
+                            fill="none" 
+                            viewBox="0 0 24 24" 
+                            stroke-width="2" 
+                            stroke="currentColor" 
+                            class="w-5 h-5">
+         
+                            <path stroke-linecap="round" 
+                            stroke-linejoin="round" 
+                             d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v1a2 2 0 002 2h12a2 2 0 002-2v-1" />
+                            </svg>
+                        
+                        Download for Linux</button>
+                    <button class="p-4 text-white  rounded-xl bg-lightBlue text-xl bold font-display">Open Discord in your browser</button>
+                </div>
+ 
+        </section>
+
+        <!--section1-->
+
+        <section class=" w-full ">
+
+            <div class="flex flex-col justify-center items-center gap-50 my-80">
+
+                  <!--part1-->
+
+            <div class=" p-8  bg-linear-to-r from-sec1Blue1 to-sec1Blue2 w-7/11 flex justify-center items-center rounded-[8rem]  gap-12">
+
+                <!--video-->
+                <div>
+
+                     <video 
+                     class="w-full rounded-[8rem]"
+                     autoplay muted loop playsinline>
+                    <source src="./image/sec1-vd01.mp4" type="video/mp4">
+                    </video>
+
+                </div>
+
+                <!--sec1 text-->
+                <div class="flex flex-col gap-2">
+                    <h1 class="font-display text-white font-extrabold text-4xl">
+                        MAKE YOUR<br> GROUP CHATS<br> MORE FUN
+                    </h1>
+
+                    <p class="font-display text-white text-md">
+                        Use custom emoji, stickers,<br> soundboard effects and 
+                        more to <br>add your personality to your voice,<br> video, or text chat. 
+                        Set your avatar and a custom status, 
+                        and<br> write your own<br> profile to show up in chat your way.
+                    </p>
+                </div>
+
+            </div>
+
+          
+
+            <!--part2-->
+
+             <div class=" p-8  bg-linear-to-r from-sec1Blue1 to-sec1Blue2 w-7/11 flex justify-center items-center rounded-[8rem]  gap-12">
+
+               
+
+                <!--sec1 text-->
+                <div class="flex flex-col gap-2">
+                    <h1 class="font-display text-white font-extrabold text-4xl">
+                        STREAM LIKE <BR>YOU'RE IN THE <BR>SAME ROOM
+                    </h1>
+
+                    <p class="font-display text-white text-md">
+                       High quality and low latency streaming <br>
+                       makes it feel like you're hanging out on 
+                       <br>the couch with friends while playing 
+                       <br>a game, watching shows, looking
+                       <br> at photos, or
+                    idk doing homework or<br> something.
+                    </p>
+                </div>
+
+                 <!--video-->
+                <div>
+
+                     <video 
+                     class="w-full rounded-[8rem]"
+                     autoplay muted loop playsinline>
+                    <source src="./image/sec1-vdo2.mp4" type="video/mp4">
+                    </video>
+
+                </div>
+
+            </div>
+
+              <!--part3-->
+
+             <div class="p-8 bg-linear-to-r from-sec1Blue1 to-sec1Blue2 flex items-center rounded-[8rem]  gap-12">
+
+                <!--video-->
+                <div>
+
+                     <video 
+                     class="w-full rounded-[8rem]"
+                     autoplay muted loop playsinline>
+                    <source src="./image/sec1-vdo3.mp4" type="video/mp4">
+                    </video>
+
+                </div>
+
+                <!--sec3 text-->
+                <div class="w-4/11 flex flex-col gap-2 ">
+                    <h1 class="font-display text-white font- text-4xl">
+                        HOP IN WHEN <br>YOU'RE FREE<br> NO NEED TO <br>CALL
+                    </h1>
+
+                    <p class="font-display text-white text-md">
+                        Easily hop in and out of voice or text 
+                        <br>chats without having to call or invite
+                        <br> anyone, so your party chat lasts before, 
+                        <br>during, and after your game session
+                    </p>
+                </div>
+
+            </div>
+
+
+            </div>
+
+          
+        </section>
+
+
+    </div>
+
+    <!-- <script src="https://cdn.tailwindcss.com"></script> -->
+</body>
+</html>
